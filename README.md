@@ -4,6 +4,12 @@ Structure paper PDFs into a knowledge graph (Paper, Method, Dataset, Claim, Limi
 
 Licensed under the [MIT License](LICENSE).
 
+## Technology decisions
+
+Python extracts evidence from PDFs and exposes graph queries through MCP. The React viewer lets readers explore connections between papers. Each claim needs a path back to its source.
+
+[Mechanisms, alternatives and dependencies](docs/tech-stack.md)
+
 ## Design philosophy
 
 LiteratureGraphContext is a **structured evidence layer** for literature review—not an AI that writes your related work or discovers research gaps for you.
