@@ -1,8 +1,14 @@
 # Technology decisions
 
-Python extracts evidence from PDFs and exposes graph queries through MCP. The React viewer lets readers explore connections between papers. Each claim needs a path back to its source.
+The main goal is to compare related work and give AI tools structured evidence they can trace back to papers.
 
-**Evidence.** Linked files describe the implementation. Unless explicitly documented, the original rationale and whether alternatives were evaluated are unknown. Comparisons and proposed checks below are retrospective.
+## Product goals and design
+
+Reviewing related work took too much manual effort. A collection of summaries made it hard to see where two papers differed. The primary question is what changed across methods, datasets, claims and limitations. Exploring connections visually is a secondary use.
+
+For example, start with papers that share a dataset, compare their methods and limitations, then inspect the passage supporting each claim. Python handles PDF extraction and structured records. Graph queries connect records across papers, and MCP lets an AI client retrieve those records with supporting evidence. The comparison should remain useful even when the viewer is closed.
+
+The goals above reflect the developer’s account. The comparisons below are retrospective. The original evaluation of individual libraries is undocumented unless stated.
 
 ## How it works and retrospective comparisons
 

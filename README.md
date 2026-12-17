@@ -6,7 +6,7 @@ Licensed under the [MIT License](LICENSE).
 
 ## Technology decisions
 
-Python extracts evidence from PDFs and exposes graph queries through MCP. The React viewer lets readers explore connections between papers. Each claim needs a path back to its source.
+The main goal is to compare related work and give AI tools structured evidence they can trace back to papers. Python extracts evidence from PDFs and exposes graph queries through MCP. The React viewer lets readers explore connections between papers. Each claim needs a path back to its source.
 
 [Mechanisms, alternatives and dependencies](docs/tech-stack.md)
 
