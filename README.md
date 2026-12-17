@@ -6,7 +6,20 @@ Licensed under the [MIT License](LICENSE).
 
 ## Technology decisions
 
-The main goal is to compare related work and give AI tools structured evidence they can trace back to papers. Python extracts evidence from PDFs and exposes graph queries through MCP. The React viewer lets readers explore connections between papers. Each claim needs a path back to its source.
+Start with a shared method or dataset and ask what differs across papers. LiteratureGraphContext structures the evidence at indexing time so the AI client you already use can request a comparison and follow a claim back to its source.
+
+| Technology | Role in the review workflow |
+| --- | --- |
+| Python, PyMuPDF | Read PDF pages and preserve the page references needed to check evidence. |
+| OpenAI, Anthropic, Gemini, Ollama | Let each user choose the model that extracts structured records. |
+| Pydantic | Check that extracted records follow a common schema across providers. |
+| Kuzu | Store and query the paper graph locally without running a separate database server. |
+| Neo4j | Support deployments that use a separate graph database service. |
+| Keyword search, embeddings, reciprocal rank fusion (RRF) | Combine matches on specific terms with semantically related candidates. |
+| MCP | Let the user's existing AI client request selected comparisons and evidence, reducing the need to resend full PDFs. |
+| Typer, FastAPI | Run indexing from the CLI and expose the background service over HTTP. |
+| Zotero | Bring existing library entries into the indexing workflow. |
+| TypeScript, React, Three.js | Explore paper relationships in an optional visual interface. |
 
 [Mechanisms, alternatives and dependencies](docs/tech-stack.md)
 
