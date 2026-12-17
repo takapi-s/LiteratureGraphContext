@@ -8,8 +8,6 @@ Reviewing related work took too much manual effort. A collection of summaries ma
 
 For example, start with papers that share a dataset, compare their methods and limitations, then inspect the passage supporting each claim. Python handles PDF extraction and structured records. Graph queries connect records across papers, and MCP lets an AI client retrieve those records with supporting evidence. The comparison should remain useful even when the viewer is closed.
 
-The goals above reflect the developer’s account. The comparisons below are retrospective. The original evaluation of individual libraries is undocumented unless stated.
-
 ## How it works and retrospective comparisons
 
 ### From PDF pages to evidence
